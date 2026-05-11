@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Specific Green Palette for Student Complaint Portal -->
+    <color name="primary">#2E7D32</color> <!-- Forest Green -->
+    <color name="primary_dark">#1B5E20</color>
+    <color name="primary_variant">#1B5E20</color>
+    <color name="secondary">#81C784</color> <!-- Light Green -->
+    <color name="accent">#FFA000</color> <!-- Amber for contrast -->
+
+    <!-- Backgrounds -->
+    <color name="background_light">#F1F8E9</color>
+    <color name="bg_light">#F1F8E9</color>
+
+    <color name="text_main">#212121</color>
+    <color name="text_hint">#616161</color>
+
+    <!-- Priority Colors -->
+    <color name="bg_low">#E8F5E9</color>
+    <color name="txt_low">#2E7D32</color>
+
+    <color name="bg_medium">#E3F2FD</color>
+    <color name="txt_medium">#1565C0</color>
+
+    <color name="bg_high">#FFF3E0</color>
+    <color name="txt_high">#EF6C00</color>
+    <color name="priority_high">#EF6C00</color>
+
+    <color name="bg_urgent">#FFEBEE</color>
+    <color name="txt_urgent">#C62828</color>
+</resources>
